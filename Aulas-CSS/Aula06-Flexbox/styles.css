@@ -1,0 +1,26 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-transform: uppercase;
+    font-family: sans-serif;
+    font-weight: bold;
+}
+
+.container{
+    display: flex;
+    height: 200px;
+    flex-direction: row;  /*row, row-reverse, column, column-reverse, (os 3 mais usados) */
+    justify-content: flex-start ; /* flex-start, center, flex-end, space-aroud, space-evenly */
+    align-items: flex-start; /* stretch, flex-start, flex-end, center, baseline(eixo transversal/vertical) */
+    border: 2px, solid yellow;
+    flex-wrap: wrap; /* nowrap, wrap, warp-reverse*/
+    align-content: center; /*stretch, flex-start, flex-end,(pode usar space around) so serve para quebra de lina */
+
+}
+
+.item{
+    background-color: tomato;
+    margin: 10px;
+    padding: 10px 0;
+}

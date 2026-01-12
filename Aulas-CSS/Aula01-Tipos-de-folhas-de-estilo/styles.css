@@ -1,0 +1,11 @@
+p{
+    font-family: "rubik", monospace;
+    font-weight: 100; /* de 100 a 900 */
+    font-style: italic;
+}
+
+
+#exemplo{
+    text-transform: capitalize;
+    text-align: center;
+}

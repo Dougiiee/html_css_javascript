@@ -1,0 +1,14 @@
+#itens{
+    background-color: rgb(197, 237, 185);
+    height: 200px;
+}
+
+
+span{
+    background-color: rgb(110, 200, 82);
+}
+
+#span2{
+    position: relative;
+    top: 20px;
+}

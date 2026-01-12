@@ -1,0 +1,19 @@
+#block{
+    background-color: #e934344c;
+}
+
+#inline{
+    background-color: #5be9344c;
+}
+
+#inlineBlock{
+    background-color: #3434e94c;
+}
+
+p{
+    background-color: red ;
+}
+
+span{
+    background-color: green;
+}

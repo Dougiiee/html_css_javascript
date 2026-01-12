@@ -1,0 +1,16 @@
+img{
+    border-radius: 50%;
+    /* border: 2px solid red ; */
+    height: 500px;
+    filter: grayscale(100%);
+}
+
+
+
+#doug{
+    background-image: url('assets/perfil\ p.jfif');
+    height: 500px;
+    width: 500px;
+    background-size: cover;
+    background-position: center;
+}
